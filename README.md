@@ -5,7 +5,7 @@ Co-founded and scaled a VC-backed startup, building outstanding products and tec
 Today, I focus on designing and leading **Agentic AI systems** — building AI that operates reliably in real-world environments.
 
 
-## 🚀 Currently Building
+## 🚀 Currently Building (Publicly)
 
 **TakeCare** — AI-powered medication assistant for WhatsApp  
 This project was born from a personal need.
